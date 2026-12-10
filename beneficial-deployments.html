@@ -42,6 +42,7 @@
     @media (max-width: 620px){ .paper-card { grid-template-columns: 1fr; justify-items: start; } .paper-card__cred { max-width: none; } }
     /* hero keyword line + company logos */
     .bd-tagline { font-size: .95rem; font-weight: 600; color: var(--color-muted); margin: 2px 0 0; }
+    .bd-subhead { font-family: var(--font-display); font-size: clamp(1.15rem,2.6vw,1.5rem); color: var(--color-accent); font-weight: 600; letter-spacing: -.01em; margin: 6px 0 16px; }
     .bd-logos { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 14px; }
     .bd-logos img { height: 20px; width: auto; opacity: .82; }
     .bd-avail { font-family: var(--font-sans); font-size: .8rem; color: var(--color-muted); }
@@ -81,9 +82,9 @@
       <div class="container">
         <div class="hero hero--show">
           <div class="hero__copy prose">
-            <h1>Hi, I'm Arthur.<br>I open hard markets, and I've never stopped showing up for the mission.</h1>
-            <p class="hero__lede"><strong>For years I opened African markets nobody had sold into</strong> for MuleSoft, a Salesforce company: 19 countries from zero. In those same years, in those same places, I kept turning up for an education NGO in Nairobi. <strong>Beneficial Deployments is the first role where the commercial work and the mission are one job.</strong></p>
-            <p class="bd-tagline reveal">Operator · Market builder · Education &amp; nonprofit · INSEAD/Wharton MBA</p>
+            <h1>Hi, I'm Arthur.</h1>
+            <p class="bd-subhead reveal">Operator · Market builder · Education &amp; nonprofit · INSEAD/Wharton MBA</p>
+            <p class="hero__lede"><strong>Beneficial Deployments is the first role where the commercial work and the mission are one job.</strong> For years I opened African markets nobody had sold into, and in those same places I kept turning up for an education NGO in Nairobi.</p>
             <div class="bd-logos reveal">
               <img src="assets/logos/salesforce.svg" alt="Salesforce">
               <img src="assets/logos/mulesoft.svg" alt="MuleSoft">
